@@ -1,0 +1,62 @@
+:root{ --bg0:#06080c; --bg1:#0a1322; --muted:#9fb3c8; --text:#eafaff; --cyan:#22d3ee; --green:#10b981; --red:#ef4444; }
+*{ box-sizing:border-box }
+body{ margin:0; color:var(--text); font-family:Inter,system-ui,Segoe UI,Roboto,sans-serif; background:
+  radial-gradient(900px 600px at 20% -10%, rgba(34,211,238,0.22), transparent 60%),
+  radial-gradient(800px 500px at 100% 0%, rgba(59,130,246,0.18), transparent 60%),
+  linear-gradient(180deg, var(--bg1), var(--bg0));
+  background-attachment:fixed; }
+.wrap{ max-width:1360px; margin:0 auto; padding:16px 16px 40px }
+.glass{ background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border:1px solid rgba(255,255,255,0.10); border-radius:16px }
+.chip{ background: rgba(255,255,255,0.08); color:var(--muted); border-radius:9999px; padding:4px 10px; font-size:12px }
+.btn-ghost{ background: rgba(255,255,255,0.08); color: var(--text); border:1px solid rgba(255,255,255,0.12); padding:10px 14px; border-radius:10px; font-weight:600; cursor: pointer; }
+.input, select{ background: rgba(0,0,0,0.25); border:1px solid rgba(255,255,255,0.14); border-radius:10px; padding:10px 12px; color:var(--text) }
+.w-full { width: 100%; }
+.ok,.err{ display:none; white-space:pre-wrap; padding:10px; border-radius:12px; margin-top: 8px; }
+.ok{ background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.35); color:#94f2c7 }
+.err{ background:rgba(239,68,68,0.12); border:1px solid rgba(239,68,68,0.35); color:#fecaca }
+.chart-box{ height:260px } .chart-box canvas{ width:100%!important; height:100%!important }
+.spark{ height:50px } .spark canvas{ width:100%!important; height:100%!important }
+input[type="date"]{ color-scheme:dark } input[type="date"]::-webkit-calendar-picker-indicator{ filter: invert(1) brightness(1.8) }
+.cards{ display:flex; flex-direction:column; gap:12px }
+.card-row{ display:grid; grid-template-columns: 72px 1fr auto; gap:14px; align-items:center; padding:12px 14px; border-radius:16px; border:1px solid rgba(255,255,255,0.10);
+  background: radial-gradient(120% 120% at -10% -20%, rgba(255,255,255,0.08), rgba(255,255,255,0.03)); }
+.card-row:hover{ box-shadow:0 8px 24px rgba(2,244,255,0.08); border-color: rgba(34,211,238,0.35) }
+.thumb{ width:72px; height:72px; border-radius:12px; object-fit:cover; background:rgba(255,255,255,0.06) }
+.title{ font-weight:800; letter-spacing:.01em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+.pills{ display:flex; flex-wrap:wrap; gap:8px; margin-top:6px }
+.pill{ font-size:12px; padding:4px 8px; border-radius:9999px; background:rgba(255,255,255,0.08); color:#cde8ff; border:1px solid rgba(255,255,255,0.10) }
+.pill strong{ color:#eafaff; margin-left:4px }
+.good{ border-color: rgba(16,185,129,0.45) } .bad{ border-color: rgba(239,68,68,0.45) }
+@media(max-width:640px){ .card-row{ grid-template-columns:56px 1fr; } .thumb{ width:56px; height:56px } }
+.mini-cards{ display:flex; flex-direction:column; gap:8px; margin-top:10px; max-height:320px; overflow:auto }
+.mini{ display:flex; justify-content:space-between; gap:10px; padding:8px 10px; border-radius:12px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08) }
+.big-metric{ font-size:44px; font-weight:800; letter-spacing:.02em }
+.caption{ color:var(--muted); font-size:12px; margin-top:2px }
+.grid { display: grid; }
+.grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gap-3 { gap: 0.75rem; }
+.mb-4 { margin-bottom: 1rem; }
+.p-4 { padding: 1rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.font-bold { font-weight: 700; }
+.text-xs { font-size: 0.75rem; line-height: 1rem; }
+.text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+.uppercase { text-transform: uppercase; }
+.text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+.font-extrabold { font-weight: 800; }
+.text-green-400 { color: #4ade80; }
+.text-red-400 { color: #f87171; }
+@media (min-width: 640px) {
+  .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .lg\:flex-row { flex-direction: row; }
+  .lg\:items-end { align-items: flex-end; }
+}
